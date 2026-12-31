@@ -1,0 +1,7 @@
+# Only what the Go build needs. Never .env or built programs.
+*
+!go.mod
+!go.sum
+!cmd
+!internal
+!migrations
