@@ -35,4 +35,5 @@ go.work.sum
 
 # Local data and built programs
 bin/
-data/
+/data/
+/backend/data/
